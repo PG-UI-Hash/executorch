@@ -512,6 +512,12 @@ ATEN_OPS = (
         ],
     ),
     op_target(
+        name = "op_cummax",
+        deps = [
+            "//executorch/kernels/portable/cpu/util:math_util",
+        ],
+    ),
+    op_target(
         name = "op_cummin",
         deps = [
             "//executorch/kernels/portable/cpu/util:math_util",
