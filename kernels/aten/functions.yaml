@@ -139,6 +139,8 @@
 
 - op: cosh.out
 
+- op: cummax.out
+
 - op: cummin.out
 
 - op: cumsum.out
